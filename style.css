@@ -1,0 +1,41 @@
+:root{color-scheme:dark;--bg:#181918;--sand:#f0e9da;--ink:#222320;--muted:#726d62;--accent:#9f352e;--line:#d1c8b7}
+*{box-sizing:border-box}
+html{min-height:100%;font-family:Inter,Arial,sans-serif}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% 20%,#30312d 0,#1d1e1b 42%,#111210 100%);color:var(--sand);display:grid;place-items:center}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,white 0 1px,transparent 1px 5px);opacity:.018}
+.shell{max-width:520px;width:100%;padding:32px 22px;position:relative}
+.profile{background:var(--sand);color:var(--ink);padding:34px 30px 22px;box-shadow:0 18px 80px #0007;border:1px solid #ccc5b8;position:relative;overflow:hidden;border-radius:5px}
+.profile::before{content:"";position:absolute;top:0;left:0;width:100%;height:5px;background:var(--accent)}
+.cover{display:flex;align-items:center;gap:24px;margin-bottom:20px}
+.cover-rule{flex:1;border-top:1px solid #c5baaa;border-bottom:1px solid #c5baaa;height:5px}
+.mark{position:relative;flex:0 0 90px;width:90px;height:90px;border:1px solid #978d7e;border-radius:50%;display:grid;place-items:center;color:var(--accent)}
+.mark::after{content:"";position:absolute;inset:6px;border-radius:50%;border:1px dashed #b3a38e}
+.folder{position:relative;width:46px;height:32px;border:2px solid var(--accent);border-radius:3px;transform:rotate(-8deg);background:var(--sand)}
+.folder::before{content:"";position:absolute;left:-2px;top:-9px;width:19px;height:8px;border:2px solid var(--accent);border-bottom:0;border-radius:3px 4px 0 0;background:var(--sand)}
+.mark>span{position:absolute;transform:rotate(-8deg);font-weight:900;font-size:26px;line-height:1}
+header{text-align:center;margin-bottom:33px}
+h1{margin:0;font-size:clamp(2rem,8vw,3.4rem);line-height:.91;letter-spacing:-.065em;font-weight:950;font-family:"Arial Black",Arial,sans-serif}
+h1 span{display:block;color:var(--accent);margin-top:6px}
+.intro{font-size:15px;line-height:1.6;margin:17px 0 0;color:var(--muted);font-family:Georgia,serif;font-style:italic}
+.section-title{display:flex;align-items:center;gap:12px;text-transform:uppercase;letter-spacing:.12em;font-size:12px;font-weight:800;color:var(--muted);margin-bottom:14px}
+.section-title i{height:1px;background:var(--line);flex:1}
+.contacts{display:grid;gap:12px}
+.contact-row{display:flex;align-items:center;gap:14px;min-height:79px;padding:14px 16px;text-decoration:none;color:var(--ink);border:1px solid #c9bfaf;background:#f7f2e8;border-radius:3px;transition:border-color .18s,background .18s,transform .18s}
+a.contact-row:hover{background:#fffaf0;border-color:var(--accent);transform:translateY(-2px)}
+a.contact-row:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.contact-icon{width:44px;height:44px;flex:0 0 44px;border-radius:50%;display:grid;place-items:center;background:#e4d9c8;color:var(--accent)}
+.contact-copy{min-width:0;flex:1;display:grid;gap:6px;line-height:1.15}
+.contact-name{font-size:17px;font-weight:800}
+.contact-detail{font-size:14px;color:var(--muted);overflow-wrap:anywhere}
+.contact-action{font-size:12px;color:var(--accent);font-weight:800;flex:none;text-transform:uppercase;letter-spacing:.045em}
+.contact-row.unavailable .contact-action{display:none}
+.icon-envelope{width:24px;height:17px;border:2px solid currentColor;border-radius:3px;position:relative;overflow:hidden}
+.icon-envelope::before{content:"";position:absolute;width:16px;height:16px;border:2px solid currentColor;border-top:0;border-left:0;transform:rotate(45deg);left:2px;top:-9px}
+.icon-instagram{width:23px;height:23px;border:2px solid currentColor;border-radius:6px;position:relative;display:grid;place-items:center}
+.icon-instagram::before{content:"";width:8px;height:8px;border:2px solid currentColor;border-radius:50%}
+.icon-instagram::after{content:"";position:absolute;width:3px;height:3px;background:currentColor;border-radius:50%;right:3px;top:3px}
+footer{display:flex;align-items:center;gap:15px;margin-top:30px;color:var(--muted);font:italic 13px Georgia,serif}
+footer p{margin:0}footer .divider{flex:1;height:1px;background:var(--line)}
+@media(max-width:390px){.shell{padding:18px 12px}.profile{padding:28px 19px 21px}.contact-row{padding:12px 10px;gap:11px}.contact-detail{font-size:13px}.contact-action{font-size:10px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.icon-whatsapp{display:block;width:25px;height:25px;object-fit:contain}

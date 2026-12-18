@@ -1,0 +1,5 @@
+WhatsApp icon: Font Awesome Brands by Fonticons, Inc., licensed under CC BY 4.0.
+https://fontawesome.com/icons/whatsapp?f=brands&s=solid
+https://creativecommons.org/licenses/by/4.0/
+Source path: https://iconsdb.app/icon/fa7-brands/whatsapp
+Changes: resized, recolored to match the site palette, and rasterized as PNG.
